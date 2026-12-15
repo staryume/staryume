@@ -1,21 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="960" height="270"><defs>
- <linearGradient id="sky" x2="1" y2=".3"><stop stop-color="#f2f2f2"/><stop offset=".52" stop-color="#efedfa"/><stop offset="1" stop-color="#c8c6ff"/></linearGradient>
- <linearGradient id="wave"><stop stop-color="#d8b4fe"/><stop offset="1" stop-color="#554fba"/></linearGradient>
- <path id="spark" d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z"/>
- <style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Menlo,Consolas,monospace;font-weight:700;letter-spacing:2px}
- @media(prefers-reduced-motion:no-preference){.glint{animation:glint 3s ease-in-out infinite alternate}.swell{animation:swell 7s ease-in-out infinite alternate}}
- @keyframes glint{to{opacity:.25}}@keyframes swell{to{transform:translate(-35px,8px)}}</style>
-</defs><rect width="960" height="270" fill="url(#sky)"/>
- <g fill="none" stroke="#514bb1" stroke-width="1.1" opacity=".55" transform="rotate(-24 780 116)">
- <ellipse cx="780" cy="116" rx="168" ry="46"/><ellipse cx="780" cy="116" rx="180" ry="53"/><circle cx="780" cy="116" r="98" stroke-dasharray="2 6"/>
- <circle cx="624" cy="99" r="6" fill="#514bb1"/></g>
- <path fill="url(#wave)" opacity=".42" d="M0 228 Q217 296 498 204 T960 132 V280 H0Z"/>
- <path class="swell" fill="url(#wave)" opacity=".77" d="M0 209 C270 255 396 188 627 207 S886 209 1030 124 V280 H0Z"/>
- <path fill="#191831" d="M0 243 C256 191 506 304 960 187 V280 H0Z"/>
- <path fill="none" stroke="#d8b4fe" stroke-width="2" d="M0 263 Q263 233 555 253 T980 201"/>
- <g transform="translate(780 111) rotate(9)"><path fill="#514bb1" d="M0 -87 L19 -22 H86 L32 17 L53 82 L0 42 L-53 82 L-32 17 L-86 -22 H-19Z"/>
- <path stroke="white" stroke-width="5" stroke-linejoin="round" fill="none" d="M0 -69 L16 -16 H68 L25 15 L41 65 L0 34 L-41 65 L-25 15 L-68 -16 H-16Z"/>
- <use href="#spark" fill="#d8b4fe" transform="scale(2.2)"/></g><use href="#spark" transform="translate(616 56) scale(0.8)" fill="#514bb1" class="glint" style="animation-delay:-0.0s"/><use href="#spark" transform="translate(688 143) scale(0.65)" fill="white" class="glint" style="animation-delay:-0.6s"/><use href="#spark" transform="translate(884 49) scale(1.2)" fill="white" class="glint" style="animation-delay:-1.2s"/><use href="#spark" transform="translate(899 165) scale(0.65)" fill="#514bb1" class="glint" style="animation-delay:-1.7999999999999998s"/><use href="#spark" transform="translate(565 178) scale(0.6)" fill="#514bb1" class="glint" style="animation-delay:-2.4s"/><use href="#spark" transform="translate(705 35) scale(0.5)" fill="white" class="glint" style="animation-delay:-3.0s"/><use href="#spark" transform="translate(816 178) scale(0.45)" fill="white" class="glint" style="animation-delay:-3.5999999999999996s"/><use href="#spark" transform="translate(661 196) scale(0.8)" fill="white" class="glint" style="animation-delay:-4.2s"/><use href="#spark" transform="translate(485 47) scale(0.48)" fill="#514bb1" class="glint" style="animation-delay:-4.8s"/>
- <rect x="47" y="38" width="277" height="29" fill="#d8b4fe"/><text x="60" y="58" class="mono" font-size="16" fill="#13121e">CREATOR PROFILE // 01</text>
- <text x="42" y="149" font-weight="1000" letter-spacing="-4" fill="#0a0a0a" font-size="96" textLength="504" lengthAdjust="spacingAndGlyphs">STARYUME</text>
- <text x="49" y="187" class="mono" fill="#42405f" font-size="19">ILLUSTRATION  ×  CODE</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270">
+<title>staryume — Illustration × Code</title>
+<defs>
+<linearGradient id="sky" ><stop offset="0.000" stop-color="#fafaff" stop-opacity="1.000"/><stop offset="0.250" stop-color="#f5f4ff" stop-opacity="1.000"/><stop offset="0.500" stop-color="#eae6ff" stop-opacity="1.000"/><stop offset="0.750" stop-color="#cbc1fb" stop-opacity="1.000"/><stop offset="1.000" stop-color="#e0eaff" stop-opacity="1.000"/></linearGradient><radialGradient id="aura" cx=".5" cy=".5" r=".5"><stop offset="0.000" stop-color="#f2bcff" stop-opacity="1.000"/><stop offset="0.500" stop-color="#af89ff" stop-opacity="0.533"/><stop offset="1.000" stop-color="#6654fe" stop-opacity="0.000"/></radialGradient><linearGradient id="silk" ><stop offset="0.000" stop-color="#a287ff" stop-opacity="0.000"/><stop offset="0.200" stop-color="#9982ff" stop-opacity="0.333"/><stop offset="0.400" stop-color="#edc3ff" stop-opacity="1.000"/><stop offset="0.600" stop-color="#d9baff" stop-opacity="1.000"/><stop offset="0.800" stop-color="#809dff" stop-opacity="1.000"/><stop offset="1.000" stop-color="#6841ff" stop-opacity="0.000"/></linearGradient><linearGradient id="ray" ><stop offset="0.000" stop-color="#bbbbff" stop-opacity="0.000"/><stop offset="0.250" stop-color="#bbccff" stop-opacity="0.533"/><stop offset="0.500" stop-color="#fffaff" stop-opacity="1.000"/><stop offset="0.750" stop-color="#ffffff" stop-opacity="0.267"/><stop offset="1.000" stop-color="#c99fff" stop-opacity="0.000"/></linearGradient><linearGradient id="lower" ><stop offset="0.000" stop-color="#6e68ff" stop-opacity="0.000"/><stop offset="0.200" stop-color="#9288ff" stop-opacity="0.200"/><stop offset="0.400" stop-color="#7661fb" stop-opacity="1.000"/><stop offset="0.600" stop-color="#cfa8ff" stop-opacity="1.000"/><stop offset="0.800" stop-color="#7fcaff" stop-opacity="1.000"/><stop offset="1.000" stop-color="#7e71ff" stop-opacity="0.200"/></linearGradient><linearGradient id="edge" x1=".23" x2=".77" y2="1"><stop offset="0.000" stop-color="#ffffff" stop-opacity="1.000"/><stop offset="0.167" stop-color="#8c8bfa" stop-opacity="1.000"/><stop offset="0.333" stop-color="#efffff" stop-opacity="1.000"/><stop offset="0.500" stop-color="#6352d7" stop-opacity="1.000"/><stop offset="0.667" stop-color="#291e90" stop-opacity="1.000"/><stop offset="0.833" stop-color="#bbaaff" stop-opacity="1.000"/><stop offset="1.000" stop-color="#ffffff" stop-opacity="1.000"/></linearGradient><linearGradient id="lens" x1=".2" x2=".87" y2="1"><stop offset="0.000" stop-color="#ffffff" stop-opacity="1.000"/><stop offset="0.200" stop-color="#9999ff" stop-opacity="1.000"/><stop offset="0.400" stop-color="#5e42ec" stop-opacity="1.000"/><stop offset="0.600" stop-color="#3736ca" stop-opacity="1.000"/><stop offset="0.800" stop-color="#9487ff" stop-opacity="1.000"/><stop offset="1.000" stop-color="#e3faff" stop-opacity="1.000"/></linearGradient><linearGradient id="surface" x1=".18" x2=".68" y2="1"><stop offset="0.000" stop-color="#f6fbff" stop-opacity="1.000"/><stop offset="0.167" stop-color="#98ccff" stop-opacity="1.000"/><stop offset="0.333" stop-color="#8986fe" stop-opacity="1.000"/><stop offset="0.500" stop-color="#7864fd" stop-opacity="1.000"/><stop offset="0.667" stop-color="#4930cd" stop-opacity="1.000"/><stop offset="0.833" stop-color="#29189e" stop-opacity="1.000"/><stop offset="1.000" stop-color="#90d6ff" stop-opacity="1.000"/></linearGradient><linearGradient id="shine" x1=".36" x2=".54" y2=".9"><stop offset="0.000" stop-color="#ffffff" stop-opacity="0.800"/><stop offset="0.333" stop-color="#ffe4ff" stop-opacity="0.400"/><stop offset="0.667" stop-color="#e5baff" stop-opacity="0.067"/><stop offset="1.000" stop-color="#ffffff" stop-opacity="0.000"/></linearGradient><radialGradient id="halo" ><stop offset="0.000" stop-color="#ffffff" stop-opacity="1.000"/><stop offset="0.500" stop-color="#ffc5ff" stop-opacity="0.678"/><stop offset="1.000" stop-color="#cf8eff" stop-opacity="0.000"/></radialGradient><radialGradient id="blue" ><stop offset="0.000" stop-color="#c6fbff" stop-opacity="1.000"/><stop offset="0.500" stop-color="#7ed3ff" stop-opacity="0.533"/><stop offset="1.000" stop-color="#7b78ff" stop-opacity="0.000"/></radialGradient><linearGradient id="glow" x1=".45" x2=".37" y2="1"><stop offset="0.000" stop-color="#9e87ff" stop-opacity="0.000"/><stop offset="0.333" stop-color="#dbaaff" stop-opacity="0.267"/><stop offset="0.667" stop-color="#ffc1ff" stop-opacity="0.702"/><stop offset="1.000" stop-color="#fffaff" stop-opacity="1.000"/></linearGradient>
+<path id="star" d="M-19 -89 C-10 -110 10 -110 19 -89 L39 -45 Q42 -39 50 -38 L95 -32 C119 -29 124 -10 107 6 L72 38 Q66 44 68 52 L76 96 C81 120 64 129 44 118 L7 96 Q0 92 -7 96 L-44 118 C-64 129 -81 120 -76 96 L-68 52 Q-66 44 -72 38 L-107 6 C-124 -10 -119 -29 -95 -32 L-50 -38 Q-42 -39 -39 -45Z"/>
+<clipPath id="inside"><use href="#star"/></clipPath>
+<filter id="soft" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="10"/></filter>
+<filter id="blur" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+<clipPath id="frame"><rect width="960" height="270" rx="28"/></clipPath>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  #glass { animation: float 6s ease-in-out infinite alternate }
+  #light { animation: light 5s ease-in-out infinite alternate }
+}
+@keyframes float {to {transform:translateY(-6px)}}
+@keyframes light {to {opacity:.56}}
+</style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="270" fill="url(#sky)"/>
+<ellipse cx="747" cy="133" rx="334" ry="225" fill="url(#aura)" opacity=".65"/>
+<g fill="none">
+<path d="M230 318 C560 312 676 -73 1050 57" stroke="url(#silk)" stroke-width="63" filter="url(#soft)" opacity=".52"/>
+<path d="M232 306 C560 300 659 -86 1050 45" stroke="url(#ray)" stroke-width="2" opacity=".7"/>
+<path d="M260 305 C580 328 702 134 997 96" stroke="url(#lower)" stroke-width="85" filter="url(#soft)" opacity=".77"/>
+<path d="M260 268 C580 291 702 97 997 59" stroke="url(#ray)" stroke-width="2"/>
+<path d="M200 303 C540 185 810 380 1040 92" stroke="url(#silk)" stroke-width="44" filter="url(#soft)" opacity=".64"/>
+<path d="M200 282 C540 164 810 359 1040 71" stroke="url(#ray)" stroke-width="1.6"/>
+</g>
+<g id="glass"><g transform="translate(728 123) rotate(11) scale(.94)">
+<use href="#star" fill="#201074" opacity=".53" transform="translate(2 13)" filter="url(#soft)"/>
+<use href="#star" fill="url(#edge)" stroke="url(#edge)" stroke-width="2.5"/>
+<use href="#star" fill="url(#lens)" transform="scale(.978)"/>
+<use href="#star" fill="url(#surface)" transform="scale(.91)" stroke="url(#edge)" stroke-width="3"/>
+<g clip-path="url(#inside)" transform="scale(.93)">
+<ellipse cx="-26" cy="53" rx="120" ry="42" transform="rotate(-35)" fill="url(#halo)" opacity=".84"/>
+<path d="M-110 134 Q-8 44 127 -15 L122 139 H-110Z" fill="url(#glow)"/>
+<ellipse cx="82" cy="-3" rx="62" ry="92" fill="url(#blue)" opacity=".92"/>
+<path d="M-119 19 Q-63 5 -21 19 Q43 40 113 -8 L122 -118 H-119Z" fill="url(#shine)"/>
+<ellipse cx="-37" cy="-54" rx="65" ry="37" fill="url(#halo)"/>
+<ellipse cx="-52" cy="108" rx="25" ry="43" fill="url(#blue)"/>
+<ellipse cx="67" cy="99" rx="28" ry="38" fill="url(#halo)"/>
+</g>
+<g fill="none" stroke="white" stroke-linecap="round" id="light">
+<path d="M-104 -18 Q-102 -23 -87 -24 L-52 -30 Q-37 -32 -33 -41 L-12 -86 Q-6 -99 4 -96" stroke-width="4" filter="url(#blur)"/>
+<path d="M-105 -19 Q-101 -26 -84 -26 L-47 -31 M-29 -51 L-13 -86 Q-7 -99 3 -97 M57 -32 L97 -26 Q110 -24 109 -14 M70 99 Q73 121 50 112 M-70 102 Q-72 118 -58 116" stroke-width="2.4"/>
+</g>
+</g></g>
+<g font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Helvetica, Arial, sans-serif" text-anchor="middle">
+<text x="288" y="141" font-size="94" font-weight="700" fill="#161520" letter-spacing="-1.8">staryume</text>
+<text x="288" y="198" font-size="29" font-weight="500" fill="#4d4962" letter-spacing="0">Illustration × Code</text>
+</g></g></svg>
