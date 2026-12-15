@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="960" height="270"><defs>
+ <linearGradient id="sky" x2="1" y2=".3"><stop stop-color="#13121e"/><stop offset=".52" stop-color="#201d32"/><stop offset="1" stop-color="#373072"/></linearGradient>
+ <linearGradient id="wave"><stop stop-color="#d8b4fe"/><stop offset="1" stop-color="#554fba"/></linearGradient>
+ <path id="spark" d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z"/>
+ <style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Menlo,Consolas,monospace;font-weight:700;letter-spacing:2px}
+ @media(prefers-reduced-motion:no-preference){.glint{animation:glint 3s ease-in-out infinite alternate}.swell{animation:swell 7s ease-in-out infinite alternate}}
+ @keyframes glint{to{opacity:.25}}@keyframes swell{to{transform:translate(-35px,8px)}}</style>
+</defs><rect width="960" height="270" fill="url(#sky)"/>
+ <g fill="none" stroke="#b9abff" stroke-width="1.1" opacity=".55" transform="rotate(-24 780 116)">
+ <ellipse cx="780" cy="116" rx="168" ry="46"/><ellipse cx="780" cy="116" rx="180" ry="53"/><circle cx="780" cy="116" r="98" stroke-dasharray="2 6"/>
+ <circle cx="624" cy="99" r="6" fill="#b9abff"/></g>
+ <path fill="url(#wave)" opacity=".42" d="M0 228 Q217 296 498 204 T960 132 V280 H0Z"/>
+ <path class="swell" fill="url(#wave)" opacity=".77" d="M0 209 C270 255 396 188 627 207 S886 209 1030 124 V280 H0Z"/>
+ <path fill="#100f19" d="M0 243 C256 191 506 304 960 187 V280 H0Z"/>
+ <path fill="none" stroke="#d8b4fe" stroke-width="2" d="M0 263 Q263 233 555 253 T980 201"/>
+ <g transform="translate(780 111) rotate(9)"><path fill="#514bb1" d="M0 -87 L19 -22 H86 L32 17 L53 82 L0 42 L-53 82 L-32 17 L-86 -22 H-19Z"/>
+ <path stroke="white" stroke-width="5" stroke-linejoin="round" fill="none" d="M0 -69 L16 -16 H68 L25 15 L41 65 L0 34 L-41 65 L-25 15 L-68 -16 H-16Z"/>
+ <use href="#spark" fill="#d8b4fe" transform="scale(2.2)"/></g><use href="#spark" transform="translate(616 56) scale(0.8)" fill="#b9abff" class="glint" style="animation-delay:-0.0s"/><use href="#spark" transform="translate(688 143) scale(0.65)" fill="white" class="glint" style="animation-delay:-0.6s"/><use href="#spark" transform="translate(884 49) scale(1.2)" fill="white" class="glint" style="animation-delay:-1.2s"/><use href="#spark" transform="translate(899 165) scale(0.65)" fill="#b9abff" class="glint" style="animation-delay:-1.7999999999999998s"/><use href="#spark" transform="translate(565 178) scale(0.6)" fill="#b9abff" class="glint" style="animation-delay:-2.4s"/><use href="#spark" transform="translate(705 35) scale(0.5)" fill="white" class="glint" style="animation-delay:-3.0s"/><use href="#spark" transform="translate(816 178) scale(0.45)" fill="white" class="glint" style="animation-delay:-3.5999999999999996s"/><use href="#spark" transform="translate(661 196) scale(0.8)" fill="white" class="glint" style="animation-delay:-4.2s"/><use href="#spark" transform="translate(485 47) scale(0.48)" fill="#b9abff" class="glint" style="animation-delay:-4.8s"/>
+ <rect x="47" y="38" width="277" height="29" fill="#d8b4fe"/><text x="60" y="58" class="mono" font-size="16" fill="#13121e">CREATOR PROFILE // 01</text>
+ <text x="42" y="149" font-weight="1000" letter-spacing="-4" fill="#ffffff" font-size="96" textLength="504" lengthAdjust="spacingAndGlyphs">STARYUME</text>
+ <text x="49" y="187" class="mono" fill="#cad0e1" font-size="19">ILLUSTRATION  ×  CODE</text></svg>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 46" width="580" height="46"><style>text{font:600 22px Arial,sans-serif;fill:#b9abff}.l1,.l2{opacity:0}
+ @media(prefers-reduced-motion:no-preference){.line{animation:show 15s infinite}.l1{animation-delay:-10s}.l2{animation-delay:-5s}.type{animation:type 5s steps(36) infinite}}
+ @keyframes show{0%,32.99%{opacity:1}33%,100%{opacity:0}}@keyframes type{0%{width:0}45%,98%{width:580px}100%{width:0}}</style>
+ <defs><clipPath id="clip"><rect class="type" width="580" height="46"/></clipPath></defs><g clip-path="url(#clip)"><text class="line l0" x="290" y="31" text-anchor="middle">Indie Developer &amp; Digital Creator</text><text class="line l1" x="290" y="31" text-anchor="middle">Building little things that make life better</text><text class="line l2" x="290" y="31" text-anchor="middle">繁體中文 ✧ English</text></g></svg>
