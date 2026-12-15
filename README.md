@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img width="100%" src="./assets/header-light.svg" alt="STARYUME — Illustration × Code">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/glass-dark.svg">
+  <img width="100%" src="./assets/glass-light.svg" alt="staryume — Illustration × Code">
 </picture>
 
 <div align="center">
